@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+.env
+.venv/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/
+
+# Data
+docs/*.pdf
+docs/*.docx
+
+# Cache
+*.sqlite*
+
+# VSCode / PyCharm
+.idea/
+.vscode/
